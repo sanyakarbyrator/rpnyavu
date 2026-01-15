@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\kotlin\common\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest13873735733113253535.xml:2:13-83
+INJECTED from D:\kotlin\common\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest13873735733113253535.xml:2:13-83
+	package
+		INJECTED from D:\kotlin\common\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest13873735733113253535.xml
+	xmlns:android
+		ADDED from D:\kotlin\common\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest13873735733113253535.xml:2:23-81
+uses-sdk
+INJECTED from D:\kotlin\common\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest13873735733113253535.xml reason: use-sdk injection requested
+INJECTED from D:\kotlin\common\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest13873735733113253535.xml
+INJECTED from D:\kotlin\common\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest13873735733113253535.xml
+	android:targetSdkVersion
+		INJECTED from D:\kotlin\common\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest13873735733113253535.xml
+	android:minSdkVersion
+		INJECTED from D:\kotlin\common\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest13873735733113253535.xml
